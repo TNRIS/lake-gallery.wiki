@@ -17,7 +17,7 @@ The Story Content table will contain 1, and only 1, record for each lake. The mi
 
 Use the story of Lake Travis as an example for a properly completed form.
 
-#### Section Options
+#### Additional Page Options
 * nav - a single word. This word will appear as a link representing the section as a page within the horizontal navigation bar across the top of the story.
 * header - the emboldened title of the page appearing before any content.
 * photo main - one of two optional pictures which can be uploaded and explicitly utilized within the text/content.
@@ -66,7 +66,7 @@ Image: https://en.wikipedia.org/wiki/Stovepipe_Johnson
 ```
 <a href="https://en.wikipedia.org/wiki/Stovepipe_Johnson" target="_blank">Adam Rankin Johnson</a>
 ```
-* Example:
+  * Example:
 ```
 <p>
 One of the most famous movies in history is <a href="https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)" target="_blank">The Wizard of Oz</a>. My favorite part of the movie is the ending... when it stops. The credits are fantastic.
