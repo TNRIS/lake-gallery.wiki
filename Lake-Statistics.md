@@ -1,5 +1,3 @@
-## Lake Statistics
-
 The Lake Statistics table will contain 1, and only 1, record for each lake. Creating a record for a lake within the Lake Statistics table will automatically add the 'Statistics' page to that lakes' story. Only the specific statistics from the lakes' Lake Statistics form will appear on the 'Statistics' page. The minimum required form field to create a record is **Lake** (chosen from the dropdown).
 
 Complete the form with whatever statistics are available. Populating a statistic under either 'General Statistics' or 'Dam Statistics' header will automatically render said header on the Statistics page for the lake and list the populated statistics below. They can be updated or removed at any time by editing and saving the form for this record.
