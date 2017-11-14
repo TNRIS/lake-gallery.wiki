@@ -18,11 +18,15 @@ The Story Content table will contain 1, and only 1, record for each lake. The mi
 #### Section Options
 * nav - a single word. This word will appear as a link representing the section as a page within the horizontal navigation bar across the top of the story.
 * header - the emboldened title of the page appearing before any content.
-* photo main - one of two optional pictures which can be uploaded and intentionally utilized within the text/content.
+* photo main - one of two optional pictures which can be uploaded and explicitly utilized within the text/content.
 * content - the text block and actual content of the page. will include any paragraphed text/narrative, reference to uploaded pictures, links, and listed sources. 
-* photo - two of two optional pictures which can be uploaded and intentionally utilized within the text/content.
+* photo - two of two optional pictures which can be uploaded and explicitly utilized within the text/content.
 
 #### Uploading Pictures
+For any 'photo' option on the form, you can click `Choose File` to upload a picture to use mixed within the textual content. These pictures do not automatically render, but instead must be intentionally added to the textual content (see next section of this wiki). 
 
+Selected files are uploaded to an S3 bucket within the Amazon Cloud and made accessible to the app via a designated URL. After a chosen file is selected, you will need to click 'Save and continue editing' at the bottom of the form to actually upload the photo, display the designated URL, and then utilize said URL in the text/content and render the picture.
+
+Uploaded picture will display on the form to the right of the 'Choose File' button. Under the picture, the designated URL will display as it should be referenced within the text/content.  You will copy and past this URL when adding it to the text.
 
 #### Writing Text/Content Blocks
