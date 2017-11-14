@@ -1,7 +1,7 @@
 
 # Lake Gallery Content Management
 
-The Texas Lake Gallery application permits users to navigate the various lakes around the state and view the 'story' of each lake. The content of each lake story is derived from numerous tables within an Amazon RDS Postgres database. The tables used to edit and manage the content for each story include **Historical Aerial Links**, **Lake Statistics**, **Significant Events**, and the narrative **Story Content**.
+The Texas Lake Gallery application permits users to navigate the various lakes around the state and view the 'story' of each lake. The content of each lake story is derived from numerous tables within an Amazon RDS Postgres database. The tables used to edit and manage the content for each story include the narrative **Story Content**, **Lake Statistics**, **Significant Events**, and **Historical Aerial Links**.
 
 With the proper credentials, the content tables can be accessed and managed by visting: `lake-gallery.tnris.org/admin`
 
@@ -72,3 +72,15 @@ Image: https://en.wikipedia.org/wiki/Stovepipe_Johnson
 One of the most famous movies in history is <a href="https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)" target="_blank">The Wizard of Oz</a>. My favorite part of the movie is the ending... when it stops. The credits are fantastic.
 </p>
 ```
+
+---
+
+## Lake Statistics
+
+---
+
+## Significant Events
+
+---
+
+## Historical Aerial Links
