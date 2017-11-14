@@ -39,7 +39,7 @@ The page text/content is rendered with HTML. This permits greater control to you
   * Example:
 ```
 <p>
-There once was a lake and all through the land, this lake was special and it had many friends. It was born in the early 19th century and still lives to this day. It hosts dinner on Thursdays for its' boater friends.
+There once was a lake and all through the land; this lake was special and it had many friends. It was born in the early 19th century and still lives to this day. It hosts dinner on Thursdays for its' boater friends.
 </p>
 ```
   * Pictures - Uploaded pictures can be added to the text in between paragraphs (between the previous closing `</p>` tag and the next paragraph's opening `<p>` tag). Pictures will be added within a container (conceptually) designated with opening `<figure>` and closing `</figure>` tags. Inside of these container figure tags, first we can add the picture with the `<img class="picZoom" src="<uploaded photo url>" />` tag (no separate closing tag needed). Secondly, add the picture caption tags (whether adding a caption or not) as `<figcaption>` and `</figcaption>` while populating any desired caption text between them.
@@ -47,6 +47,28 @@ There once was a lake and all through the land, this lake was special and it had
 ```
 <figure>
 <img class="picZoom" src="https://lake-gallery-static.s3.amazonaws.com/media/Lake Travis/buchanan1936.jpg" />
-<figcaption></figcaption>
+<figcaption>This is some optional caption text.</figcaption>
 </figure>
+```
+* Sources - Noting sources for the content of the story is suggested at the end of the text/content for the page. They should be listed within a container (conceptually) designated with opening `<sources>` and closing `</sources>` tags. Inside of these container sources tags, each source can be listed with the single tag `<br />` at the end (`<br />` creates a new line, ultimately stacking each source in the list). The last source listed does not need the new line tag. It is also suggested the first item within the container sources tags deliberately be `Sources: <br />` to serve as a header to the sources list.
+  * Example:
+```
+<sources>
+Sources:<br />
+http://www.hillcountrynews.com<br />
+https://texashistory.unt.edu/<br />
+http://kxan.com/blog/2010/04/07/tom-miller-dam-turns-70/ <br />
+Image: https://en.wikipedia.org/wiki/Stovepipe_Johnson
+</sources>
+```
+* External Links - Within text paragraphs, picture captions, or listed sources, you can easily add hyperlinks to external webpages by wrapping the link text with `<a href="<link url>" target="_blank">` and closing tag `</a>`.
+  * Example:
+```
+<a href="https://en.wikipedia.org/wiki/Stovepipe_Johnson" target="_blank">Adam Rankin Johnson</a>
+```
+* Example:
+```
+<p>
+One of the most famous movies in history is <a href="https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)" target="_blank">The Wizard of Oz</a>. My favorite part of the movie is the ending... when it stops. The credits are fantastic.
+</p>
 ```
