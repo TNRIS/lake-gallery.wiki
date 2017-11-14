@@ -29,7 +29,7 @@ The page text/content is rendered with HTML. This permits greater control to you
 There once was a lake and all through the land; this lake was special and it had many friends. It was born in the early 19th century and still lives to this day. It hosts dinner on Thursdays for its' boater friends.
 </p>
 ```
-  * Pictures - Uploaded pictures can be added to the text in between paragraphs (between the previous closing `</p>` tag and the next paragraph's opening `<p>` tag). Pictures will be added within a container (conceptually) designated with opening `<figure>` and closing `</figure>` tags. Inside of these container figure tags, first we can add the picture with the `<img class="picZoom" src="<uploaded photo url>" />` tag (no separate closing tag needed). Secondly, add the picture caption tags (whether adding a caption or not) as `<figcaption>` and `</figcaption>` while populating any desired caption text between them.
+* Pictures - Uploaded pictures can be added to the text in between paragraphs (between the previous closing `</p>` tag and the next paragraph's opening `<p>` tag). Pictures will be added within a container (conceptually) designated with opening `<figure>` and closing `</figure>` tags. Inside of these container figure tags, first we can add the picture with the `<img class="picZoom" src="<uploaded photo url>" />` tag (no separate closing tag needed). Secondly, add the picture caption tags (whether adding a caption or not) as `<figcaption>` and `</figcaption>` while populating any desired caption text between them.
   * Example:
 ```
 <figure>
