@@ -15,6 +15,8 @@ The most important table. Each lake is 'disabled' (grayed out) within the applic
 
 The Story Content table will contain 1, and only 1, record for each lake. The minimum required form fields to create a record are the **Lake** (chosen from the dropdown), **Summary** (a general, paragraphed description of the lake), and **History** (a paragraphed narrative history of the lake). Additionally, there are 3 separate pages which will render has individual sections in the story; each with their own options for a page navigation word, header, and text content. You also have the option to upload pictures to be used within the various text blocks throughout each section of the story.
 
+Use the story of Lake Travis as an example for a properly completed form.
+
 #### Section Options
 * nav - a single word. This word will appear as a link representing the section as a page within the horizontal navigation bar across the top of the story.
 * header - the emboldened title of the page appearing before any content.
@@ -29,4 +31,22 @@ Selected files are uploaded to an S3 bucket within the Amazon Cloud and made acc
 
 Uploaded picture will display on the form to the right of the 'Choose File' button. Under the picture, the designated URL will display as it should be referenced within the text/content.  You will copy and past this URL when adding it to the text.
 
+To change/overwrite a picture, click 'Choose File', select a picture, and then click 'Save' at the bottom of the form. To delete a picture, click the checkbox labelled 'Clear' and then click 'Save' at the bottom of the form.
+
 #### Writing Text/Content Blocks
+The page text/content is rendered with HTML. This permits greater control to you and other content managers to format and organize the page according to the desired outcome.
+* Paragraphs - Text paragraphs must be designated with surrounding `<p>` and `</p>` tags. This declares the chunk of text as an individual paragraph with space before and after the text.
+  * Example:
+```
+<p>
+This is a paragraph. Oh my, it is so lovely.
+</p>
+```
+  * Pictures - Uploaded pictures can be added to the text in between paragraphs (between the previous closing `</p>` tag and the next paragraph's opening `<p>` tag). Pictures will be added within a container (conceptually) designated with opening `<figure>` and closing `</figure>` tags. Inside of these container figure tags, first we can add the picture with the `<img class="picZoom" src="*<uploaded photo url>*" />` tag (no separate closing tag needed). Secondly, add the picture caption tags (whether adding a caption or not) as `<figcaption>` and `</figcaption>` while populating any desired caption text between them.
+  * Example:
+```
+<figure>
+<img class="picZoom" src="https://lake-gallery-static.s3.amazonaws.com/media/Lake Travis/buchanan1936.jpg" />
+<figcaption></figcaption>
+</figure>
+```
