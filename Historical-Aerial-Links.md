@@ -4,4 +4,7 @@ The Historical Aerial Links table contains records of individual raster services
 
 All 3 fields **Lake** (chosen from dropdown), **Year** (the 4 digit year the imagery was photographed), and **Link** (URL of the historical aerial raster service) are required to add/edit a record to the Historical Aerial Links table.
 
+Currently, Historical Imagery Services must be tiled ESRI services hosted in ArcServer or ArcGIS Online. We can change this in the future. Use the 'MapServer' tiled service opposed to a FeatureService.
+Example: `https://tiles.arcgis.com/tiles/r0GBst8Pgyny9qhA/arcgis/rest/services/1960/MapServer`
+
 [<-- Back to Main Page](home)
