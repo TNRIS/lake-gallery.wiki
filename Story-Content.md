@@ -59,5 +59,10 @@ Image: https://en.wikipedia.org/wiki/Stovepipe_Johnson
 One of the most famous movies in history is <a href="https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)" target="_blank">The Wizard of Oz</a>. My favorite part of the movie is the ending... when it stops. The credits are fantastic.
 </p>
 ```
+* Comments - Since story blocks are rendered as HTML, comment tags `<!--` and `-->` can be used in the text blocks to make notes which are seen by editors in the admin console but not rendered as part of the application to end users.
+  * Example:
+```
+<!-- this is a comment and this text will not show up on the website -->
+```
 
 [<-- Back to Main Page](home)
