@@ -1,8 +1,8 @@
-2019 Lakes of Texas Application Updates 
+# 2019 Lakes of Texas Application Updates 
 
-Lakes of Texas Landing Page
+## Lakes of Texas Landing Page
 
-Purpose
+### Purpose
 The user will be able to explore TWDB’s Texas Reservoirs at a statewide extent. 
 Included on the page will be:
     • Statewide gray base map 
@@ -11,8 +11,9 @@ Included on the page will be:
     • Link to About page
 **Please refer to the mock-ups of the new site, found at the bottom of this document.
 
-Mock Up Specifications
+### Mock Up Specifications
 This section is intended to provide further detail regarding data, and functionality specifications for each numbered update item on the graphic mockup.
+    
     1. Update URL, Header, and About page with final name
         a. Function: 
         b. Data: “Lakes of Texas”, https://lot.tnris.org?
@@ -73,10 +74,9 @@ This section is intended to provide further detail regarding data, and functiona
         a. Function: Click point, polygon or use dropdown to select and view lake story. Once a lake has been selected, map should orient to fixed extent. There will be a 1 or 2 second delay before orientation occurs.  
         b. Data: 
 
+## Individual Lake Pages
 
-Individual Lake Pages
-
-Purpose
+### Purpose
 The user will be able to explore historical imagery for each Texas lake/reservoir as well as its history, statistics and additional lake information. 
 Included on the page will be:
     • the lake name 
@@ -90,7 +90,7 @@ Included on the page will be:
     • Dropdown for all lakes by name 
     • “Texas” button to return to statewide view 
 
-Mock Up Specifications
+### Mock Up Specifications
 This section is intended to provide further detail regarding data, and functionality specifications for each numbered update item on the graphic mockup.
     1. Remove excess layers from map and from data sources section of about page
         a. Function: Remove all additional layers from Layer Table of Contents (boat ramps, hazards, parks, etc…) Only layers that should be available in TOC are the lake polygon layer, dam points layer, Texas Imagery Service (not selectable but contains link to Texas Imagery Service page), and available historical layers. 
@@ -159,9 +159,7 @@ This section is intended to provide further detail regarding data, and functiona
 
 Please see mock ups below:
 
-
 Mock-up images show rendering of revised and improved user experience.
-
 
 Updates & Bug Fixes to Existing LoT Application Pages
 
