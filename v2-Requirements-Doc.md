@@ -5,11 +5,12 @@
 ### Purpose
 The user will be able to explore TWDB’s Texas Reservoirs at a statewide extent. 
 Included on the page will be:
-    • Statewide gray base map 
-    • Aggregated pins to identify reservoirs  
-    • Drop down to navigate by lake name
-    • Link to About page
-**Please refer to the mock-ups of the new site, found at the bottom of this document.
+- Statewide gray base map 
+- Aggregated pins to identify reservoirs  
+- Drop down to navigate by lake name
+- Link to About page
+
+_Please refer to the mock-ups of the new site, found at the bottom of this document._
 
 ### Mock Up Specifications
 This section is intended to provide further detail regarding data, and functionality specifications for each numbered update item on the graphic mockup.
