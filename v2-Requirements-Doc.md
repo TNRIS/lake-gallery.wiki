@@ -139,6 +139,6 @@ Please see mock ups below:
 
 Mock-up images show rendering of revised and improved user experience.
 
-Updates & Bug Fixes to Existing LoT Application Pages
+### Updates & Bug Fixes to Existing LoT Application Pages
 
-    1. Bug: Lake Travis. Imagery extents are not standard. Some images show and others don’t at same scale. Need to fix 1980 and 1960 imagery. 
+1. Bug: Lake Travis. Imagery extents are not standard. Some images show and others don’t at same scale. Need to fix 1980 and 1960 imagery. 
